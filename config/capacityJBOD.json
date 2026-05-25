@@ -1,10 +1,11 @@
 {
-  "brokerCapacities":[
+  "brokerCapacities": [
     {
       "brokerId": "-1",
       "capacity": {
-        "DISK": {"/tmp/kafka-logs-1": "100000", "/tmp/kafka-logs-2": "100000", "/tmp/kafka-logs-3": "50000",
-          "/tmp/kafka-logs-4": "50000", "/tmp/kafka-logs-5": "150000", "/tmp/kafka-logs-6": "50000"},
+        "DISK": {
+          "/opt/kafka": "100000"
+        },
         "CPU": "100",
         "NW_IN": "10000",
         "NW_OUT": "10000"
@@ -14,7 +15,9 @@
     {
       "brokerId": "0",
       "capacity": {
-        "DISK": {"/tmp/kafka-logs": "500000"},
+        "DISK": {
+          "/opt/kafka": "500000"
+        },
         "CPU": "100",
         "NW_IN": "50000",
         "NW_OUT": "50000"
@@ -24,7 +27,9 @@
     {
       "brokerId": "1",
       "capacity": {
-        "DISK": {"/tmp/kafka-logs-1": "250000", "/tmp/kafka-logs-2": "250000"},
+        "DISK": {
+          "/opt/kafka": "250000"
+        },
         "CPU": "100",
         "NW_IN": "50000",
         "NW_OUT": "50000"
@@ -33,3 +38,4 @@
     }
   ]
 }
+
